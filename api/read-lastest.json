@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "prev_date": "2026-11-28",
+  "date": "2026-11-30",
+  "prev_date": "2026-11-29",
   "types": [
     {
       "type": "all",
@@ -16,7 +16,7 @@
     {
       "type": "科幻末世",
       "url": "api/read-lastest/%E7%A7%91%E5%B9%BB%E6%9C%AB%E4%B8%96.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "游戏体育",
@@ -61,7 +61,7 @@
     {
       "type": "古言脑洞",
       "url": "api/read-lastest/%E5%8F%A4%E8%A8%80%E8%84%91%E6%B4%9E.json",
-      "book_count": 29
+      "book_count": 30
     },
     {
       "type": "快穿",
