@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "types": [
     {
       "type": "all",
       "url": "api/read-lastest/all.json",
       "category_count": 18,
-      "book_count": 537
+      "book_count": 538
     },
     {
       "type": "古风世情",
       "url": "api/read-lastest/%E5%8F%A4%E9%A3%8E%E4%B8%96%E6%83%85.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "科幻末世",
       "url": "api/read-lastest/%E7%A7%91%E5%B9%BB%E6%9C%AB%E4%B8%96.json",
-      "book_count": 28
+      "book_count": 30
     },
     {
       "type": "游戏体育",
@@ -26,7 +26,7 @@
     {
       "type": "女频衍生",
       "url": "api/read-lastest/%E5%A5%B3%E9%A2%91%E8%A1%8D%E7%94%9F.json",
-      "book_count": 29
+      "book_count": 30
     },
     {
       "type": "玄幻言情",
@@ -86,7 +86,7 @@
     {
       "type": "职场婚恋",
       "url": "api/read-lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "豪门总裁",
