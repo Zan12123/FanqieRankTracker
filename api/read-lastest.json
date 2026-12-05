@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "prev_date": "2026-12-03",
+  "date": "2026-12-05",
+  "prev_date": "2026-12-04",
   "types": [
     {
       "type": "all",
@@ -36,7 +36,7 @@
     {
       "type": "种田",
       "url": "api/read-lastest/%E7%A7%8D%E7%94%B0.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "年代",
@@ -86,7 +86,7 @@
     {
       "type": "职场婚恋",
       "url": "api/read-lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 29
+      "book_count": 30
     },
     {
       "type": "豪门总裁",
