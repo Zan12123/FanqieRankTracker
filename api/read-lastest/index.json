@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "prev_date": "2026-12-05",
+  "date": "2026-12-07",
+  "prev_date": "2026-12-06",
   "types": [
     {
       "type": "all",
       "url": "api/read-lastest/all.json",
       "category_count": 18,
-      "book_count": 537
+      "book_count": 536
     },
     {
       "type": "古风世情",
@@ -26,7 +26,7 @@
     {
       "type": "女频衍生",
       "url": "api/read-lastest/%E5%A5%B3%E9%A2%91%E8%A1%8D%E7%94%9F.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "玄幻言情",
@@ -41,7 +41,7 @@
     {
       "type": "年代",
       "url": "api/read-lastest/%E5%B9%B4%E4%BB%A3.json",
-      "book_count": 29
+      "book_count": 30
     },
     {
       "type": "现言脑洞",
@@ -86,7 +86,7 @@
     {
       "type": "职场婚恋",
       "url": "api/read-lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 29
+      "book_count": 28
     },
     {
       "type": "豪门总裁",
