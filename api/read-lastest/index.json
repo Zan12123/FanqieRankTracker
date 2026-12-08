@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "prev_date": "2026-12-06",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "types": [
     {
       "type": "all",
       "url": "api/read-lastest/all.json",
       "category_count": 18,
-      "book_count": 536
+      "book_count": 537
     },
     {
       "type": "古风世情",
@@ -86,7 +86,7 @@
     {
       "type": "职场婚恋",
       "url": "api/read-lastest/%E8%81%8C%E5%9C%BA%E5%A9%9A%E6%81%8B.json",
-      "book_count": 28
+      "book_count": 29
     },
     {
       "type": "豪门总裁",
