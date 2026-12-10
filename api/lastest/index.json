@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
-  "prev_date": "2026-12-08",
+  "date": "2026-12-10",
+  "prev_date": "2026-12-09",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 18,
-      "book_count": 538
+      "book_count": 536
     },
     {
       "type": "古风世情",
@@ -41,7 +41,7 @@
     {
       "type": "年代",
       "url": "api/lastest/%E5%B9%B4%E4%BB%A3.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "现言脑洞",
@@ -66,12 +66,12 @@
     {
       "type": "快穿",
       "url": "api/lastest/%E5%BF%AB%E7%A9%BF.json",
-      "book_count": 28
+      "book_count": 29
     },
     {
       "type": "青春甜宠",
       "url": "api/lastest/%E9%9D%92%E6%98%A5%E7%94%9C%E5%AE%A0.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "星光璀璨",
@@ -81,7 +81,7 @@
     {
       "type": "女频悬疑",
       "url": "api/lastest/%E5%A5%B3%E9%A2%91%E6%82%AC%E7%96%91.json",
-      "book_count": 30
+      "book_count": 29
     },
     {
       "type": "职场婚恋",
