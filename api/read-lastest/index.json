@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "prev_date": "2026-12-09",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
   "types": [
     {
       "type": "all",
       "url": "api/read-lastest/all.json",
       "category_count": 18,
-      "book_count": 539
+      "book_count": 533
     },
     {
       "type": "古风世情",
@@ -16,7 +16,7 @@
     {
       "type": "科幻末世",
       "url": "api/read-lastest/%E7%A7%91%E5%B9%BB%E6%9C%AB%E4%B8%96.json",
-      "book_count": 30
+      "book_count": 28
     },
     {
       "type": "游戏体育",
@@ -36,12 +36,12 @@
     {
       "type": "种田",
       "url": "api/read-lastest/%E7%A7%8D%E7%94%B0.json",
-      "book_count": 30
+      "book_count": 28
     },
     {
       "type": "年代",
       "url": "api/read-lastest/%E5%B9%B4%E4%BB%A3.json",
-      "book_count": 30
+      "book_count": 28
     },
     {
       "type": "现言脑洞",
